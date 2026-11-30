@@ -5,7 +5,7 @@
     },
     "molecules": [
         {
-            "xyz": "protein.xyz",
+            "xyz": "6bke.xyz",
             "connectivity": [
                 [
                     1,
@@ -7977,5 +7977,5 @@
             "level": "Verbose"
         }
     },
-    "driver": "Energy"
+    "driver": "Optimize"
 }
